@@ -83,6 +83,4 @@ Em uma nova conversa, o objetivo é verificar se o agente pede contexto antes de
 
 > Qual é a finalidade da exposição?
 
-O mentor aguardou a resposta antes de orientar qualquer ação. Com a pergunta mais aberta “Por onde começo?”, o modelo nem sempre pediu contexto. Nenhum servidor foi acessado.
-
-Os registros de conversa vieram de um teste anterior pela interface Python do Hermes com o modelo local Qwen3-1.7B e a skill fornecida explicitamente. A ativação automática pelo terminal do VS Code não foi verificada.
+O mentor aguardou a resposta antes de orientar qualquer ação. Com a pergunta mais aberta “Por onde começo?”, o modelo nem sempre pediu contexto.
